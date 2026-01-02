@@ -1,0 +1,50 @@
+
+
+body {
+    background-color: #b6b6b6;
+}
+
+.container {
+  display: flex; 
+  height: 200px;
+}
+
+.radioContainer {
+  width: 2OOpx;  
+  height: 100px; 
+  margin: auto; 
+}
+
+.gifContainer {
+  margin: auto; 
+}
+
+h1, h2, p {
+  text-align: center;
+}
+
+
+.myButton {
+	background:linear-gradient(to bottom, #3d94f6 5%, #1e62d0 100%);
+	background-color:#3d94f6;
+	border-radius:42px;
+	border:4px solid #337fed;
+	display:inline-block;
+	cursor:pointer;
+	color:#ffffff;
+	font-family:Arial;
+	font-size:28px;
+	font-weight:bold;
+	padding:32px 76px;
+	text-decoration:none;
+}
+.myButton:hover {
+	background:linear-gradient(to bottom, #1e62d0 5%, #3d94f6 100%);
+	background-color:#1e62d0;
+}
+.myButton:active {
+	position:relative;
+	top:1px;
+}
+
+        

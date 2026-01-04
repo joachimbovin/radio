@@ -1,6 +1,6 @@
 import glob
 
-tracklist = glob.glob("files/*")
+tracklist = glob.glob("tracks/*")
 
 tracklist = [tracklist[i][7:] for i in range(len(tracklist))]
 
